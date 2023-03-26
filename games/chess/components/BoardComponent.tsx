@@ -2,12 +2,12 @@ import RestartAltIcon from '@mui/icons-material/RestartAlt';
 import UndoIcon from '@mui/icons-material/Undo';
 import { Button } from '@mui/material';
 import { useCallback, useEffect, useState } from 'react';
-import Prompt from '../../components/Prompt';
-import { BOARD_LENGTH } from '../../pages/chess';
-import styles from '../../styles/chess.module.css';
-import { getRandomInt, log } from '../../utils/utils';
+import Prompt from '../../../components/Prompt';
+import styles from '../../../styles/chess.module.css';
+import { getRandomInt, log } from '../../../utils/utils';
 import Piece, { PieceEnum } from '../classes/Piece';
 import Tile from '../classes/Tile';
+import { BOARD_LENGTH } from '../constants';
 import PieceComponent from './PieceComponent';
 import TileComponent from './TileComponent';
 

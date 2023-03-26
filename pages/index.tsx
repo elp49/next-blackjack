@@ -33,10 +33,7 @@ function Home({ cookiesConfig: [isCookiesEnabled, setIsCookiesEnabled] }: Global
       {isSettingsOpen && <Settings configs={settingsConfigs} onClose={closeSettings} />}
       <div className={styles.container}>
         <div className="whole column">
-          <div className="third column">
-            {/* <h1>Blackjack</h1>
-            <h3>best of luck ;)</h3> */}
-          </div>
+          <div className="third column"></div>
           <div className="column" style={{ width: '100%' }}>
             <Link href="/blackjack" className={`${styles.sexyButton} ${styles.large}`}>
               Blackjack
@@ -46,6 +43,9 @@ function Home({ cookiesConfig: [isCookiesEnabled, setIsCookiesEnabled] }: Global
             </Link>
             <Link href="/snake" className={`${styles.sexyButton} ${styles.large}`}>
               Snake
+            </Link>
+            <Link href="/solitaire" className={`${styles.sexyButton} ${styles.large}`}>
+              Solitaire
             </Link>
           </div>
           <div className="third column"></div>

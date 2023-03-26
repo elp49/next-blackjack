@@ -1,15 +1,11 @@
 import { getCookie, hasCookie, setCookie } from 'cookies-next';
 import { useEffect, useState } from 'react';
-import BoardComponent from '../chess/components/BoardComponent';
 import Layout from '../components/Layout/Layout';
 import Settings, { Configuration } from '../components/Layout/Settings';
-import { log, range } from '../utils/utils';
+import BoardComponent from '../games/chess/components/BoardComponent';
+import { X_AXIS_VALUES, Y_AXIS_VALUES } from '../games/chess/constants';
+import { log } from '../utils/utils';
 import { GlobalConfig } from './_app';
-
-export const BOARD_LENGTH = 8;
-
-export const X_AXIS_VALUES = 'A B C D E F G H'.split(' ');
-export const Y_AXIS_VALUES: number[] = range(1, BOARD_LENGTH);
 
 const COOKIE_COLOR = 'color';
 const COOKIE_DEBUG = 'debug';

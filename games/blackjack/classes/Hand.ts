@@ -1,5 +1,5 @@
-import { ACE, TEN, TWENTY_ONE } from '../../utils/constants';
-import { log } from '../../utils/utils';
+import { ACE, TEN, TWENTY_ONE } from '../../../utils/constants';
+import { log } from '../../../utils/utils';
 import Card from './Card';
 
 export enum HandResult {

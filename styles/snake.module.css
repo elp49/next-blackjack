@@ -4,6 +4,7 @@
   margin: 0.5em;
   border: 0.5em solid black;
   background-color: black;
+  user-select: none;
 }
 
 .innerBoard {
@@ -19,13 +20,41 @@
 .head {
   position: absolute;
 
-  background-color: rgb(255, 178, 34);
+  background-color: rgb(255, 180, 34);
 
   transition-duration: 5s;
   transition-timing-function: linear;
 
   border-radius: 50%;
   border: 2px solid rgb(255, 140, 0);
+  border: 2px solid rgb(255, 34, 34);
+}
+
+.body {
+  position: relative;
+  height: 100%;
+  width: 100%;
+}
+
+.tail {
+  position: absolute;
+
+  height: 100%;
+  width: 100%;
+
+  background-color: rgb(255, 180, 34);
+
+  transition-duration: 0.25s;
+  transition-timing-function: linear;
+
+  border-radius: 50%;
+}
+
+.food {
+  position: absolute;
+
+  background-color: rgb(255, 34, 34);
+  border-radius: 50%;
 }
 
 @media all and (orientation: landscape) {

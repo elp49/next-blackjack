@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
-import { BOARD_LENGTH } from '../../pages/chess';
-import styles from '../../styles/chess.module.css';
+import styles from '../../../styles/chess.module.css';
 import Tile from '../classes/Tile';
+import { BOARD_LENGTH } from '../constants';
 import PieceComponent from './PieceComponent';
 
 export type TileProps = {

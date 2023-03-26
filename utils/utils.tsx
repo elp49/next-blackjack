@@ -1,4 +1,4 @@
-export const isDefined = (a: any) => typeof a !== 'undefined';
+export const isDefined = (a: any) => a !== undefined;
 
 export const range = (start: number, count: number) =>
   Array.apply(0, Array(count)).map((_, i) => {

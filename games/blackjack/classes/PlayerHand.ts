@@ -1,4 +1,4 @@
-import { log } from '../../utils/utils';
+import { log } from '../../../utils/utils';
 import Card from './Card';
 import Hand, { HandResult, IHand, IHandState } from './Hand';
 

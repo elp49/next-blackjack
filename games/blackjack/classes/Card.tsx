@@ -1,5 +1,5 @@
-import { ACE, FACE_CARDS, NUMBER_CARDS } from '../../utils/constants';
-import { log } from '../../utils/utils';
+import { ACE, FACE_CARDS, NUMBER_CARDS } from '../../../utils/constants';
+import { log } from '../../../utils/utils';
 
 enum Color {
   Red = 'red',

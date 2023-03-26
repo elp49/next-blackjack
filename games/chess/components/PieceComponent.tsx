@@ -1,4 +1,4 @@
-import styles from '../../styles/chess.module.css';
+import styles from '../../../styles/chess.module.css';
 import Piece from '../classes/Piece';
 
 export type PieceProps = {

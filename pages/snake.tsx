@@ -2,7 +2,7 @@ import { getCookie, hasCookie, setCookie } from 'cookies-next';
 import { useEffect, useState } from 'react';
 import Layout from '../components/Layout/Layout';
 import Settings, { Configuration } from '../components/Layout/Settings';
-import SnakeBoard from '../snake/components/SnakeBoard';
+import SnakeBoard from '../games/snake/components/SnakeBoard';
 import { log } from '../utils/utils';
 import { GlobalConfig } from './_app';
 
